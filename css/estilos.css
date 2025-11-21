@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;600&display=swap');
+
+:root {
+    --vino: #6b2e0a;
+    --bs-primary: var(--vino);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    background-color: #e49c9c;
+    color: #222;
+}
+
+#historia {
+    font-size: 2.5rem;
+    color: var(--vino);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+@media (max-width: 576px) {
+    #historia {
+        font-size: 7vw;
+    }
+}
