@@ -28,3 +28,13 @@ body {
         font-size: 7vw;
     }
 }
+@media (min-width: 576px) and (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    .hero img {
+        height: 60vh;
+        object-fit: cover;
+    }
+}
+
